@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filariose - Prevenção e Tratamento | UNINOVE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .section-card { @apply bg-white p-8 rounded-2xl shadow-sm border border-gray-100 transition-all hover:shadow-md; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navegação -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold">U</div>
+                    <span class="font-bold text-xl tracking-tight text-blue-900 hidden md:block">UNINOVE - Farmácia</span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#introducao" class="hover:text-blue-600 transition">Introdução</a>
+                    <a href="#patologia" class="hover:text-blue-600 transition">Patologia</a>
+                    <a href="#ciclo" class="hover:text-blue-600 transition">Ciclo</a>
+                    <a href="#tratamento" class="hover:text-blue-600 transition">Tratamento</a>
+                </div>
+                <button class="md:hidden text-gray-600 text-2xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-gradient text-white py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">Filariose: Prevenção e Tratamento</h1>
+            <p class="text-xl opacity-90 mb-8 max-w-2xl mx-auto">
+                Projeto Extensionista: Atenção Primária à Saúde. Analisando as estratégias de interrupção da cadeia de transmissão da elefantíase.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm">Farmácia e Bioquímica</span>
+                <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm">Santo Amaro</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-12 space-y-16">
+
+        <!-- Introdução -->
+        <section id="introducao" class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold text-blue-900 mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-circle-info text-blue-600 text-2xl"></i>
+                    Atenção Primária
+                </h2>
+                <p class="text-lg leading-relaxed text-gray-600 mb-4">
+                    A Atenção Primária à Saúde (APS) constitui o alicerce de qualquer sistema de saúde eficiente. No contexto das doenças infecciosas, o seu papel é crítico para prevenir patologias que dependem de cadeias de transmissão complexas.
+                </p>
+                <div class="bg-blue-50 border-l-4 border-blue-600 p-4 italic text-blue-800">
+                    "A filariose é uma doença negligenciada que atinge majoritariamente populações de baixa renda."
+                </div>
+            </div>
+            <div class="rounded-3xl overflow-hidden shadow-2xl">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80" alt="Profissional de saúde em atendimento" class="w-full h-auto">
+            </div>
+        </section>
+
+        <!-- Patologia Grid -->
+        <section id="patologia" class="space-y-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-gray-900">Patologia e Sintomas</h2>
+                <p class="text-gray-500 mt-2">Do quadro assintomático à elefantíase</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="section-card border-t-4 border-t-blue-500">
+                    <h3 class="font-bold text-xl mb-3">Manifestações Agudas</h3>
+                    <p class="text-gray-600">Linfangite e linfadenite, frequentemente acompanhadas por febre, mal-estar e dor localizada.</p>
+                </div>
+                <div class="section-card border-t-4 border-t-red-500">
+                    <h3 class="font-bold text-xl mb-3">Sequelas Crónicas</h3>
+                    <p class="text-gray-600">Linfedema, hidrocele, quilúria e a progressão para a elefantíase severa.</p>
+                </div>
+                <div class="section-card border-t-4 border-t-green-500">
+                    <h3 class="font-bold text-xl mb-3">Eosinofilia Tropical</h3>
+                    <p class="text-gray-600">Resposta imunológica exacerbada com sintomas respiratórios asmáticos e fibrose tecidual.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ciclo Biológico -->
+        <section id="ciclo" class="bg-blue-900 text-white rounded-3xl p-8 md:p-12">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6 italic underline decoration-blue-400">Ciclo do W. bancrofti</h2>
+                    <ul class="space-y-4">
+                        <li class="flex gap-4">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold">1</span>
+                            <p>O mosquito Culex ingere microfilárias de um indivíduo infectado.</p>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold">2</span>
+                            <p>As larvas evoluem (L1, L2, L3) nos músculos do mosquito.</p>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold">3</span>
+                            <p>A larva L3 penetra na pele humana durante a picada e migra para os vasos linfáticos.</p>
+                        </li>
+                    </ul>
+                    <div class="mt-8 p-4 bg-white/10 rounded-xl text-sm">
+                        <i class="fa-solid fa-moon mr-2"></i> **Periodicidade Noturna:** Microfilárias concentram-se no sangue entre 23:00 e 01:00.
+                    </div>
+                </div>
+                <div class="md:w-1/2 bg-white/10 p-6 rounded-2xl backdrop-blur-sm text-center">
+                    <i class="fa-solid fa-mosquito text-8xl opacity-50 mb-4"></i>
+                    <p class="text-lg">Vetor Principal:<br><span class="font-mono font-bold">Culex quinquefasciatus</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tratamento IDA -->
+        <section id="tratamento" class="space-y-12">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+                <div class="md:flex">
+                    <div class="bg-blue-600 md:w-1/3 p-12 text-white flex flex-col justify-center">
+                        <h2 class="text-4xl font-bold mb-4">Esquema IDA</h2>
+                        <p class="opacity-80">A estratégia moderna para a erradicação através do sinergismo terapêutico.</p>
+                    </div>
+                    <div class="md:w-2/3 p-8 md:p-12">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                            <div class="text-center p-4 border rounded-xl">
+                                <span class="block text-2xl font-bold text-blue-600">I</span>
+                                <span class="text-sm uppercase tracking-widest text-gray-500">Ivermectina</span>
+                            </div>
+                            <div class="text-center p-4 border rounded-xl">
+                                <span class="block text-2xl font-bold text-blue-600">D</span>
+                                <span class="text-sm uppercase tracking-widest text-gray-500">Dietilcarbamazina</span>
+                            </div>
+                            <div class="text-center p-4 border rounded-xl">
+                                <span class="block text-2xl font-bold text-blue-600">A</span>
+                                <span class="text-sm uppercase tracking-widest text-gray-500">Albendazol</span>
+                            </div>
+                        </div>
+                        <p class="mt-8 text-gray-600 leading-relaxed">
+                            Este esquema reduz dosagens individuais, minimiza efeitos adversos e diminui o risco de resistência parasitária, sendo vital para a administração coletiva em áreas endémicas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Equipa -->
+        <section class="border-t border-gray-200 pt-16">
+            <h2 class="text-2xl font-bold text-center mb-12">Equipa de Investigação</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-xs text-gray-500">
+                <p>Ana Beatriz C. Dias</p>
+                <p>Antônio Cleiton B. Araújo</p>
+                <p>Beatriz Rovel Sena</p>
+                <p>Beatriz Silva Marques</p>
+                <p>Cristiano Rodrigues</p>
+                <p>Djalma Leite Garcia</p>
+                <p>Ewerson Araújo</p>
+                <p>Guilherme Monteiro</p>
+                <p>Henrique Oliveira</p>
+                <p>Igor Albuquerque</p>
+                <p>Murilo Henrique</p>
+                <p>Nicoli Luciana</p>
+                <p>Rafael Magela</p>
+                <p>Samuel Souza</p>
+                <p>Vasconselo Barbosa</p>
+                <p>Wanessa Correia</p>
+            </div>
+            <div class="mt-8 text-center bg-gray-100 p-4 rounded-lg">
+                <p class="font-semibold text-gray-700">Orientador: Prof. MSc. Rodrigo Silva Macedo</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 px-4 mt-20">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="mb-4">Universidade Nove de Julho - Projeto Semestral 2026</p>
+            <div class="flex justify-center gap-6 text-xl mb-6">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <i class="fa-solid fa-microscope"></i>
+                <i class="fa-solid fa-pills"></i>
+            </div>
+            <p class="text-sm opacity-50">&copy; Desenvolvido para fins académicos.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll simples
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
